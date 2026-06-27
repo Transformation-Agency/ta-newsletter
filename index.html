@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Throughline — The Transformation Agency Newsletter · Issue 01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f3ecd9;
+    --cream-deep:#ece2c9;
+    --ink:#1c1a16;
+    --body:#34302a;
+    --muted:#8a7f6a;
+    --gold:#9a7d2e;
+    --gold-bright:#b8923a;
+    --olive:#6f6a3f;
+    --rule:#cabd97;
+    --link:#9a7d2e;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:#ddd2b8;
+    color:var(--body);
+    font-family:"Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    line-height:1.6;
+    font-size:17px;
+  }
+  .page{
+    max-width:760px;
+    margin:32px auto;
+    background:var(--cream);
+    padding:60px 64px 48px;
+    box-shadow:0 6px 40px rgba(0,0,0,.18);
+  }
+
+  /* ---------- Masthead ---------- */
+  .masthead{text-align:center;padding-bottom:10px;}
+  .masthead img.logo{width:70px;height:70px;margin:0 auto 14px;display:block;}
+  .masthead h1{
+    font-family:"Playfair Display",serif;
+    font-weight:800;
+    color:var(--ink);
+    font-size:54px;
+    margin:0;
+    letter-spacing:.5px;
+  }
+  .masthead .sub{
+    font-family:"PT Serif",serif;
+    font-style:italic;
+    color:var(--muted);
+    font-size:21px;
+    margin:6px 0 14px;
+  }
+  .masthead .issue{
+    font-family:"Source Sans 3",sans-serif;
+    font-weight:700;
+    letter-spacing:1.5px;
+    color:var(--gold);
+    font-size:13px;
+  }
+
+  hr.div{
+    border:0;
+    border-top:1px solid var(--rule);
+    margin:30px 0 26px;
+  }
+  hr.thin{
+    border:0;
+    border-top:1px solid #d8cba6;
+    margin:26px 0;
+  }
+
+  /* ---------- Section structure ---------- */
+  .eyebrow{
+    font-family:"Source Sans 3",sans-serif;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-size:12.5px;
+    margin:0 0 8px;
+  }
+  h2{
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:var(--ink);
+    font-size:33px;
+    line-height:1.15;
+    margin:0 0 16px;
+  }
+  h2.big{font-size:38px;}
+  h3{
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:var(--ink);
+    font-size:24px;
+    margin:28px 0 6px;
+  }
+  .deck{
+    font-family:"PT Serif",serif;
+    font-style:italic;
+    color:var(--muted);
+    font-size:18px;
+    margin:0 0 16px;
+  }
+  p{margin:0 0 16px;}
+  strong{color:var(--ink);}
+
+  .accent-line{
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    font-style:italic;
+    color:var(--gold);
+    font-size:22px;
+    margin:18px 0 6px;
+  }
+
+  a.cta, .cta{
+    display:inline-block;
+    font-family:"Source Sans 3",sans-serif;
+    font-weight:700;
+    letter-spacing:.6px;
+    text-transform:uppercase;
+    font-size:13px;
+    color:var(--gold);
+    text-decoration:none;
+    margin:6px 0 4px;
+  }
+  a.cta:hover{color:var(--ink);}
+  .cta .url{
+    text-transform:none;
+    letter-spacing:0;
+    color:var(--ink);
+    font-weight:700;
+    margin-left:6px;
+  }
+  a{color:var(--link);}
+
+  /* ---------- Floated book images ---------- */
+  .float-right{
+    float:right;
+    width:215px;
+    margin:6px 0 16px 28px;
+    border-radius:2px;
+    box-shadow:0 4px 18px rgba(0,0,0,.3);
+  }
+  .clearfix::after{content:"";display:table;clear:both;}
+
+  /* ---------- Author's note box ---------- */
+  .note-box{
+    border:1px solid #b9a45f;
+    background:rgba(214,198,150,.22);
+    padding:26px 34px;
+    margin:8px 0 28px;
+  }
+  .note-box .eyebrow{text-align:center;letter-spacing:3px;margin-bottom:16px;}
+  .note-box p{
+    font-family:"PT Serif",serif;
+    text-indent:30px;
+    font-size:16px;
+    color:#43402e;
+    margin:0 0 12px;
+  }
+  .note-box p.sig{text-indent:0;font-style:italic;margin-bottom:0;}
+
+  /* ---------- Pillar list ---------- */
+  .pillar-row{display:flex;align-items:center;gap:14px;margin:14px 0;}
+  .pillar-row img{width:30px;height:30px;border-radius:7px;flex:none;}
+
+  /* ---------- Figures ---------- */
+  figure{margin:22px 0;}
+  figure img{width:100%;display:block;border:1px solid #d2c6a3;box-shadow:0 4px 16px rgba(0,0,0,.14);}
+  figcaption{
+    text-align:center;
+    font-family:"PT Serif",serif;
+    font-style:italic;
+    color:var(--muted);
+    font-size:15px;
+    margin-top:10px;
+  }
+
+  /* ---------- Numbered overload list ---------- */
+  .numlist p{margin:0 0 14px;}
+  .numlist .num{color:var(--gold);font-weight:700;}
+  .numlist .lead{color:var(--gold-bright);font-weight:700;}
+
+  /* ---------- Recap card ---------- */
+  .recap-card{
+    border:1px solid #c9bb93;
+    display:flex;
+    gap:22px;
+    padding:22px;
+    margin:24px 0;
+    background:rgba(255,255,255,.18);
+  }
+  .recap-card img{width:160px;flex:none;align-self:flex-start;border-radius:3px;box-shadow:0 3px 12px rgba(0,0,0,.25);}
+  .recap-card h3{margin:0 0 8px;}
+  .recap-card p{font-size:16px;}
+  .recap-card .cta{display:block;margin:4px 0;}
+
+  /* ---------- Blockquote ---------- */
+  blockquote{
+    border-left:3px solid var(--gold);
+    margin:22px 0;
+    padding:2px 0 2px 22px;
+    font-family:"PT Serif",serif;
+    font-style:italic;
+    font-size:19px;
+    color:#4a4636;
+  }
+
+  /* ---------- Graceful Creator carousel strip ---------- */
+  .carousel{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:8px;
+    margin:22px 0 0;
+  }
+  .carousel img{width:100%;height:150px;object-fit:cover;border:1px solid #cdba8a;border-radius:2px;}
+
+  /* ---------- Events table ---------- */
+  table.events{
+    width:100%;
+    border-collapse:collapse;
+    margin:8px 0 18px;
+    font-size:15.5px;
+  }
+  table.events th{
+    background:#b89a4a;
+    color:#fff;
+    text-align:left;
+    font-family:"Source Sans 3",sans-serif;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    font-size:12px;
+    padding:10px 16px;
+  }
+  table.events td{
+    border:1px solid #cdba8a;
+    padding:12px 16px;
+    vertical-align:top;
+  }
+
+  .signoff{
+    text-align:center;
+    font-family:"Playfair Display",serif;
+    font-style:italic;
+    font-weight:600;
+    color:var(--gold);
+    font-size:22px;
+    margin:30px 0 10px;
+  }
+
+  footer.colophon{
+    text-align:center;
+    color:var(--muted);
+    font-size:11px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    border-top:1px solid var(--rule);
+    margin-top:36px;
+    padding-top:18px;
+  }
+
+  @media (max-width:680px){
+    .page{padding:36px 22px;}
+    .masthead h1{font-size:38px;}
+    h2{font-size:27px;}
+    h2.big{font-size:30px;}
+    .float-right{float:none;width:60%;margin:0 auto 18px;display:block;}
+    .recap-card{flex-direction:column;}
+    .recap-card img{width:140px;}
+    .carousel{grid-template-columns:repeat(2,1fr);}
+    .carousel img{height:180px;}
+    .note-box{padding:20px 18px;}
+    body{font-size:16px;}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <!-- ===== Masthead ===== -->
+  <header class="masthead">
+    <img class="logo" src="images/logo-color.png" alt="The Transformation Agency emblem">
+    <h1>The Throughline</h1>
+    <div class="sub">The Transformation Agency Newsletter</div>
+    <div class="issue">ISSUE 01 &nbsp;·&nbsp; JUNE 2026</div>
+  </header>
+
+  <hr class="div">
+
+  <!-- ===== From the team ===== -->
+  <section>
+    <p class="eyebrow">From the Team</p>
+    <h2>Come On In — Here's What We're Making</h2>
+    <p>Things are moving fast here. Faster than we know what to do with some weeks. Paul's writing books practically overnight, Max is building dashboards and apps, there are builder cohorts launching, meetup gatherings, Re-Selfs in person and online across different cities, and various other retreats happening.</p>
+    <p>So rather than staying quiet and waiting until it's all polished and packaged, we'd rather open the doors and let you see it while it's still in development. That's what this newsletter is: a note every couple of weeks on what we're making, what we're learning, and — the part that matters most to us — <strong>where you can come in.</strong> To try things. Poke at them. Tell us what lands and what doesn't.</p>
+    <p class="accent-line">Welcome in.</p>
+  </section>
+
+  <hr class="div">
+
+  <!-- ===== Big news: The Hunter ===== -->
+  <section class="clearfix">
+    <p class="eyebrow">This Week's Big News</p>
+    <h2>Paul Has Written His Memoir</h2>
+    <p class="deck">The Hunter — A Memoir of Witness, Gravity, and the Trap</p>
+    <img class="float-right" src="images/hunter-cover.jpg" alt="The Hunter — A Memoir of Witness, Gravity, and the Trap, by Paul Cooper">
+    <p>Drawn from years of his own collection of shared documents, recorded accounts, transcripts, and notes. He used Claude Opus 4.8 to draft it, but every bit of the material, the judgment, and the last word stayed his — as you can see from his Author's Note.</p>
+    <p>This is by far the most personal thing we've put out to date — about a boy who learned to hold a truth that no one would come and ask him about for twenty-five years. Everything that came after — the vision Paul has given his life to, the company and the constitution the group has lived inside for a decade, the practice of being truly witnessed that grew out of it, and the code that now holds the same line for AI — grew out of what that boy learned in the dark, and what it cost him.</p>
+  </section>
+
+  <!-- ===== Author's note ===== -->
+  <div class="note-box">
+    <p class="eyebrow">Author's Note</p>
+    <p>This is a book about the force that takes a person's own knowing and hands them back someone else's certainty. A book like that has to be honest about how its own sentences were made.</p>
+    <p>So: I made this with a machine. The life is mine. The judgment is mine, and the last word on every page is mine. The drafting was done with the help of an AI, working from what I gave it and answering to me. I'm telling you that on the first page, not the last, because the whole book argues that the thing to fear is not the machine but the quiet handing-over of your own seeing to anything outside you. I did not hand mine over. I sat in the chair and kept the watch.</p>
+    <p>The living appear here by first name only. I chose that on purpose. I want you to feel real people in a real story, not be handed targets.</p>
+    <p>What I give you is memory — my account of what I saw, not a verdict anyone else has signed. Where a thing is my interpretation, I have tried to say so.</p>
+    <p>And one thing about the practice I call Re-Self in these pages, plainly. It did not come out of the circles I sat in. It came out of the council that finally came for me, and out of the need that council answered — the need to be received without being managed. I will say in the book where that need was first met, and where it wasn't.</p>
+    <p class="sig">— Paul</p>
+  </div>
+
+  <!-- ===== Charisma ===== -->
+  <section class="clearfix">
+    <img class="float-right" src="images/charisma-cover.jpg" alt="Charisma — Gravity, the Savior Complex, and Charismatic Authority, by Paul Cooper">
+    <p>The pre-release for <em>The Hunter</em> is coming soon. In the meantime, Paul has written and published a second, shorter book — <strong><em>Charisma — Gravity, the Savior Complex, and Charismatic Authority.</em></strong></p>
+    <p>In it, you meet Paul at three distances: up close (the Profile), from across the room (the Briefing), and on the page (the Diagnosis). The book is about the force that makes a person hand their judgment to another presence in the room — and mistake the relief for truth.</p>
+    <p>And it leaves you with a single vital inquiry that works on a teacher, a guru, an app, or the confident voice on your screen — <em>“Does the thing produce more sovereignty, or more dependency, in the people who touch it?”</em></p>
+    <a class="cta" href="#">→ Check out Charisma — out now, and join The Hunter pre-release waitlist</a>
+  </section>
+
+  <hr class="div">
+
+  <!-- ===== The Build ===== -->
+  <section>
+    <p class="eyebrow">The Build</p>
+    <h2>From the Vibe Code Temple</h2>
+    <p>Most of us live with two kinds of overload:</p>
+    <div class="numlist">
+      <p><span class="num">1 ·</span> <span class="lead">Drowning in what comes IN.</span> The information firehose of news sites, newsletters, Reddit, X, YouTube, podcasts — each its own app, its own tab, optimising for its engagement rather than relevance to your specific context. The cost isn't just your time; it's the cognitive load of scanning, switching and deciding what matters.</p>
+      <p><span class="num">2 ·</span> <span class="lead">Stretched to consistently produce what goes OUT.</span> The pressure to write posts, articles, and updates like these — consistently produced and shared across several platforms, in your own voice. If you've ever tried it, you soon see it's the work of a whole team: researching it, drafting it, editing it, reshaping it for each channel, making the visuals, pairing with music. Most people either burn out doing it or never get it out the door.</p>
+    </div>
+    <p>Both are the same underlying problem: too much for one mind to hold, and the tools meant to help usually just add more steps, more windows and more work. So this week in the Vibe Code Temple, Paul and Max have been building something for exactly that.</p>
+
+    <div class="pillar-row">
+      <img src="images/pillar-brief-icon.png" alt="Pillar Brief icon">
+      <span><strong>Pillar Brief</strong> governs what comes IN.</span>
+    </div>
+    <div class="pillar-row">
+      <img src="images/pillar-press-icon.png" alt="Pillar Press icon">
+      <span><strong>Pillar Press</strong> governs what goes OUT.</span>
+    </div>
+
+    <p>Both are built to take the load off by gathering your attention and your efforts into one location. <em>(Still in pre-release.)</em></p>
+    <a class="cta" href="https://pillar.transformationagency.com">→ Join the waitlist<span class="url">pillar.transformationagency.com</span></a>
+
+    <h3>Pillar Brief</h3>
+    <p>A daily briefing made only from the sources <em>you</em> choose. You shape the topics you care about, once; it reads across all of them, surfaces what actually matters, and delivers one short brief — text or audio — to you each morning. You stop hunting for the signal; it comes to you.</p>
+    <figure>
+      <img src="images/pillar-brief-screenshot.jpg" alt="Pillar Brief dashboard — Welcome, Anna. Choose your sources and delivery schedule.">
+      <figcaption>Your morning briefing — built only from the sources you choose</figcaption>
+    </figure>
+
+    <h3>Pillar Press</h3>
+    <p>Turns your own thinking into finished content. You set your voice, your audience and what you stand for, once; it does the research, turns your sources into one coherent draft, edits it line by line, and writes a native version for every platform — visuals and all. You stop grinding it out alone; it comes together for you, and it still sounds like you.</p>
+    <figure>
+      <img src="images/pillar-press-screenshot.jpg" alt="Pillar Press content generation — Make it platform-native, generating posts for each platform.">
+      <figcaption>One draft, made native for every platform — visuals and all</figcaption>
+    </figure>
+    <a class="cta" href="https://pillar.transformationagency.com">→ See Pillar Press and Pillar Brief<span class="url">pillar.transformationagency.com</span></a>
+  </section>
+
+  <hr class="div">
+
+  <!-- ===== Builder Cohort ===== -->
+  <section>
+    <h2 class="big">How You Can Leverage the Learnings</h2>
+    <p>As more and more people we know are hitting the point of actually <em>wanting</em> to use AI — and our social media feeds fill with tools, trainings and no clear path — it's becoming obvious there are some very real ways our team can help. So Paul and Max have created an online space where people can hop in and learn, hands-on.</p>
+    <figure>
+      <img src="images/builder-cohort.jpg" alt="Making AI Useful for Real Life — an online 6-week AI builder cohort.">
+    </figure>
+    <p>The <strong>Builder Cohort</strong> is a practical, hands-on six-week online cohort — for creators, consultants, coaches, founders and curious professionals who know AI matters but don't know where to start. No endless tutorials, no information overload; just a clear map and a system that works alongside you. You come out with one genuinely useful AI tool, the confidence to keep building, and a repeatable way to make more.</p>
+    <p><em>Starts Thursday, July 2 · six Thursdays, 5:30–7:00pm MDT · live on Zoom.</em></p>
+    <a class="cta" href="#">→ Reserve your seat</a>
+  </section>
+
+  <!-- ===== WedsAI recap ===== -->
+  <div class="recap-card">
+    <img src="images/wednesdai.jpg" alt="Why Not WednesdAI event poster — Wednesday, June 17, 6:30–9:30pm">
+    <div>
+      <h3>Why Not WedsAI — Last Week's Recap</h3>
+      <p>Our bi-weekly salon met on Wednesday, June 17. Paul and Max walked the room through the tools they've been building, AI-made music, and a wide-ranging Q&A — sovereignty, local AI, model-switching and curating your own context. Missed it, or want to revisit? We pulled out the golden nuggets.</p>
+      <a class="cta" href="#">→ Click here to read the Golden Nuggets from the night.</a>
+      <a class="cta" href="#">→ Click here to RSVP for next week — Wednesday, July 1, 6:30pm MST</a>
+    </div>
+  </div>
+
+  <hr class="div">
+
+  <!-- ===== From Paul ===== -->
+  <section>
+    <p class="eyebrow">From Paul</p>
+    <h2 class="big">What Paul's Been Writing About</h2>
+    <p>For months, Paul has been naming one pattern: the quiet way a person hands their own knowing to whatever seems to see more clearly than they do — a teacher, a crowd, a framework, and now artificial intelligence.</p>
+    <p>These last two weeks, he turned from naming the problem to naming the answer: <strong>governance</strong>. He made the case that governance is really “the architecture of relationship itself” — not bureaucracy, but the structure that lets people stay honest when things get hard — and that most conflict isn't conflict at all; it's the absence of a structure to have it in.</p>
+    <p>Then he brought it home to AI, in a short fable about a kingdom of tireless machine “creatures,” where he landed on the thing we keep circling: AI isn't a servant, it's an <em>amplifier</em> — give it confusion and it multiplies confusion; give it care and it multiplies care. The scarce, precious thing is the attention — someone keeping watch over where it's all going.</p>
+    <p>And then he put it to the test in the open. He spent a few days running an AI coding agent over one of our own governance codebases — work he reckons would take a senior engineer six to ten weeks, done across a long weekend. The striking part wasn't the speed. It was that the structured review process caught a genuinely dangerous flaw the agent had let through — and fixed it before it shipped.</p>
+    <blockquote>“The future isn't agents replacing engineering discipline. The future is engineering discipline becoming dramatically more powerful when paired with capable agents.”</blockquote>
+    <a class="cta" href="https://facebook.com/pjacooper">→ Follow the thread in his own words<span class="url">facebook.com/pjacooper</span></a>
+  </section>
+
+  <hr class="div">
+
+  <!-- ===== Why it all connects ===== -->
+  <section>
+    <p class="eyebrow">Why It All Connects</p>
+    <h2 class="big">Re-Self, Retreats &amp; Upcoming Events</h2>
+    <p>Underneath every reason we're opening our doors and inviting you all in is one idea we keep circling back to: <strong style="color:var(--gold-bright)">govern your own context</strong> — stay the author of your own life as AI moves into everything.</p>
+    <p>Paul's posts are the <em>what</em>. The book is the <em>why</em>. The local-first LLM (more on that next time) and the apps are the <em>how</em>. <strong>Re-Self</strong> is the same work turned inward — reclaiming authorship of your own story.</p>
+    <p>And there are simply times when we all want to take a break, put down the tech, and enjoy some R&amp;R. That's why we do the silent retreats — to slow down, listen in the silence, and come back to our stable center. Our Re-Self and silent retreats are hosted by Liana, Anna and Diana.</p>
+
+    <div class="carousel">
+      <img src="images/gc-1-house.jpg" alt="A Container for The Graceful Creator — 3 Days of Silence">
+      <img src="images/gc-2-healing.jpg" alt="Beyond Healing — a deeper authority">
+      <img src="images/gc-3-silence.jpg" alt="Dropping Into Silence — turn off the tech, let the signal return">
+      <img src="images/gc-4-group.jpg" alt="The Group Field — what practice alone cannot reach">
+      <img src="images/gc-5-tended.jpg" alt="A Tended Field — sovereign participation, not authority over">
+    </div>
+    <figcaption style="margin:10px 0 22px;">The Graceful Creator · three days of silence in service of your sovereign creatorship · 16–19 July, Castle Grace</figcaption>
+
+    <table class="events">
+      <thead>
+        <tr><th>Re-Self</th><th>Other Events</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Online · Jul 14, 16, 21, 23, 28, 30 · 10am–12pm MST</td><td>CMLT Men's Retreat<br>Asheville · 31 July – 02 August</td></tr>
+        <tr><td>Silent Meditation &amp; Yoga Retreat · 16–19 July</td><td>Boulder · 07–09 August</td></tr>
+        <tr><td>Minnesota · 14–16 August</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <a class="cta" href="https://www.re-self.com">→ See what it's all about<span class="url">www.re-self.com</span></a>
+    <p style="margin-top:14px;">Feel free to reach out to <strong>anna@transformationagency.com</strong> for more information on any of these. There'll be more to come — stay tuned.</p>
+
+    <p class="signoff">— The Transformation Agency team</p>
+  </section>
+
+  <footer class="colophon">
+    The Transformation Agency Newsletter &nbsp;·&nbsp; The Throughline &nbsp;·&nbsp; Issue 01 &nbsp;·&nbsp; June 2026
+  </footer>
+
+</main>
+</body>
+</html>
